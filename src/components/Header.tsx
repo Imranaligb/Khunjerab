@@ -35,7 +35,7 @@ export default function Header() {
       </div>
 
       {/* Masthead */}
-      <div className="mx-auto flex max-w-7xl flex-col items-center gap-1 px-4 py-4 sm:px-6">
+      <div className="mx-auto flex max-w-7xl flex-col items-center gap-2 px-4 py-6 sm:py-8">
         <Link href="/" className="inline-block">
           <Image
             src="/logo.png"
@@ -43,10 +43,10 @@ export default function Header() {
             width={340}
             height={112}
             preload
-            className="h-auto w-[220px] sm:w-[300px]"
+            className="h-auto w-[280px] sm:w-[420px]"
           />
         </Link>
-        <p className="hidden text-xs italic text-neutral-500 sm:block">
+        <p className="font-body text-base italic text-neutral-600 sm:text-lg">
           At the Crossroads of Asia
         </p>
       </div>
