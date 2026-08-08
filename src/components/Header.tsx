@@ -47,7 +47,7 @@ export default function Header() {
           />
         </Link>
         <p className="hidden text-xs italic text-neutral-500 sm:block">
-          Independent journalism from the top of the world
+          At the Crossroads of Asia
         </p>
       </div>
 
